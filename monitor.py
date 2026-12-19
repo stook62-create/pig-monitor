@@ -36,11 +36,11 @@ STATE_FILE = ROOT / "src" / "data" / "state.json"
 # ---------- 常量锚点（来自研究框架，可随研究深入更新） ----------
 DEFAULT_COST = 37.3           # 默认持仓成本（元）
 SHARES = 54.4                 # 总股本（亿股，按 40元≈2185亿市值口径折算）
-MUYUAN_FULL_COST = 11.6       # 牧原完全成本（元/公斤，2026年5月）
+MUYUAN_FULL_COST = 11.4       # 牧原完全成本（元/公斤，2026年11月）
 INDUSTRY_COST = 13.0          # 行业平均完全成本（元/公斤以上）
 SOW_NORMAL_HOLDING = 3750     # 农业农村部正常保有量（万头，2026年5月下调后）
 SOW_DEEP_TARGET = 3650        # 反转确认所需的母猪存栏水位（万头）
-BASE_PROB = {"A": 40, "B": 45, "C": 15}  # 基准概率（%）
+BASE_PROB = {"A": 30, "B": 50, "C": 20}  # 基准概率（%，2026-12-15重定：供给拐点时滞至2027H2 → A基准40→30）
 
 SCENARIOS = {
     "A": "2027H1 周期反转",
@@ -198,24 +198,24 @@ def classify_piglet(wow: float) -> str:
 
 # 人工维护的基准值（月度/研究性数据；自动采集失败的字段也回退到这里）
 MANUAL_BASELINE = {
-    "pig_price": 10.89,            # 农业农村部周度生猪均价（2026-10-15）
-    "pig_wow": -1.6,
-    "pig_price_daily": 9.57,       # 搜猪网日度瘦肉型出栏均价（2026-10-23）
-    "pig_price_daily_date": "2026-10-23",
-    "price_date": "2026-10-15",
-    "pig_price_low": 9.5,          # 本轮低点（2026年3-4月）
+    "pig_price": 9.68,             # 全国外三元均价（2026-12-14）
+    "pig_wow": 3.0,
+    "pig_price_daily": 9.62,       # 全国均价（2026-12-15）
+    "pig_price_daily_date": "2026-12-15",
+    "price_date": "2026-12-14",
+    "pig_price_low": 8.52,         # 本轮低点（2026-11-09）
     "muyuan_june_avg_price": 9.69, # 牧原6月销售均价
     "piglet_price": 19.05,         # 农业农村部周度仔猪均价（2026-10-15）
     "piglet_wow": -2.4,
     "piglet_trend": "low",
     "frozen_stock": "high",        # 冻品库存：high/normal/low
-    "sow_stock": 3780,             # 能繁母猪存栏（万头，2026Q2末，月度数据）
-    "sow_mom": -1.33,              # 最新月环比（%，2026年6月）
-    "sow_mom_prev": -1.13,         # 上月环比（%，2026年5月）
+    "sow_stock": 3602,             # 能繁母猪存栏（万头，2026Q3末，首破3750保有量）
+    "sow_mom": -4.7,               # Q3环比（%，季度折算）
+    "sow_mom_prev": -3.2,          # Q2环比（%）
     "muyuan_cost": MUYUAN_FULL_COST,
-    "muyuan_q2_profit": -50,       # Q2单季预亏中枢（亿元，-45~-55）
-    "industry_loss_per_head": 213, # 自繁自养头均亏损（元，2026-08-03钢联数据）
-    "muyuan_close": 39.29,         # 2026-08-14收盘（自动采集会覆盖）
+    "muyuan_q2_profit": -32,       # Q3单季实际亏损（亿元，前三季-93.18）
+    "industry_loss_per_head": 329, # 自繁自养头均亏损（元，2026年11月均值）
+    "muyuan_close": 44.37,         # 2026-12-14收盘（自动采集会覆盖）
     "muyuan_year_low": 31.81,
     "muyuan_year_high": 51.29,
     "policy_supportive": True,     # 保有量下调+备案制
@@ -377,6 +377,11 @@ def probabilities(s: dict) -> dict:
         prob["A"] += 2
         prob["C"] -= 2
         reasons.append(f"能繁母猪去化加速（环比{s['sow_mom']:+.2f}%，降幅连续扩大）→ A+2 / C-2")
+
+    if 0 < s["sow_stock"] <= 3750:
+        prob["A"] -= 2
+        prob["C"] += 2
+        reasons.append("母猪跌破3750万政策保有量，政策托底限制去化深度、反转弹性受压 → A-2 / C+2")
 
     if s["piglet_trend"] == "surge":
         prob["A"] -= 3
