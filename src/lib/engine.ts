@@ -32,11 +32,11 @@ export interface Snapshot {
 }
 
 export const SHARES = 54.4
-export const MUYUAN_FULL_COST = 11.6
+export const MUYUAN_FULL_COST = 11.4
 export const INDUSTRY_COST = 13.0
 export const SOW_NORMAL_HOLDING = 3750
 export const SOW_DEEP_TARGET = 3650
-export const BASE_PROB = { A: 40, B: 45, C: 15 }
+export const BASE_PROB = { A: 30, B: 50, C: 20 } // 2026-12-15重定：供给拐点时滞至2027H2 → A基准40→30
 
 const SCENARIOS = {
   A: "2027H1 周期反转",
@@ -151,6 +151,10 @@ function probabilities(s: Snapshot) {
   if (s.sow_mom <= -1.0 && s.sow_mom < s.sow_mom_prev) {
     prob.A += 2; prob.C -= 2
     reasons.push(`能繁母猪去化加速（环比${s.sow_mom >= 0 ? "+" : ""}${s.sow_mom.toFixed(2)}%，降幅连续扩大）→ A+2 / C-2`)
+  }
+  if (s.sow_stock > 0 && s.sow_stock <= 3750) {
+    prob.A -= 2; prob.C += 2
+    reasons.push("母猪跌破3750万政策保有量，政策托底限制去化深度、反转弹性受压 → A-2 / C+2")
   }
   if (s.piglet_trend === "surge") {
     prob.A -= 3; prob.B += 3
