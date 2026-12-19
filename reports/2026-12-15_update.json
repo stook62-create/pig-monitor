@@ -1,0 +1,998 @@
+{
+  "as_of": "2026-12-15",
+  "version": "R20261215b",
+  "refreshed_at": "2026-12-15 22:30",
+  "position_cost": 37.3,
+  "snapshot": {
+    "pig_price": 9.68,
+    "pig_wow": 3.0,
+    "pig_price_daily": 9.62,
+    "pig_price_daily_date": "2026-12-15",
+    "price_date": "2026-12-14",
+    "pig_price_low": 8.52,
+    "muyuan_june_avg_price": 9.69,
+    "piglet_price": 16.73,
+    "piglet_wow": -0.2,
+    "piglet_trend": "low",
+    "frozen_stock": "high",
+    "sow_stock": 3602,
+    "sow_mom": -4.7,
+    "sow_mom_prev": -3.2,
+    "muyuan_cost": 11.4,
+    "muyuan_q2_profit": -32,
+    "industry_loss_per_head": 329,
+    "muyuan_close": 44.37,
+    "muyuan_year_low": 31.81,
+    "muyuan_year_high": 51.29,
+    "policy_supportive": true,
+    "price_history": [
+      {
+        "date": "2026-01-22",
+        "pig_price": 13.39,
+        "pig_wow": 2.5,
+        "piglet_price": 25.96,
+        "piglet_wow": 4.5,
+        "published_at": "2026-01-27"
+      },
+      {
+        "date": "2026-01-29",
+        "pig_price": 13.43,
+        "pig_wow": 0.3,
+        "piglet_price": 26.87,
+        "piglet_wow": 3.5,
+        "published_at": "2026-02-04"
+      },
+      {
+        "date": "2026-02-05",
+        "pig_price": 13.27,
+        "pig_wow": -1.2,
+        "piglet_price": 27.39,
+        "piglet_wow": 1.9,
+        "published_at": "2026-02-10"
+      },
+      {
+        "date": "2026-02-12",
+        "pig_price": 12.94,
+        "pig_wow": -2.5,
+        "piglet_price": 27.56,
+        "piglet_wow": 0.6,
+        "published_at": "2026-02-26"
+      },
+      {
+        "date": "2026-02-26",
+        "pig_price": 12.45,
+        "pig_wow": -1.3,
+        "piglet_price": 27.67,
+        "piglet_wow": 0.1,
+        "published_at": "2026-03-03"
+      },
+      {
+        "date": "2026-03-02",
+        "pig_price": 12.62,
+        "pig_wow": -2.5,
+        "piglet_price": 27.64,
+        "piglet_wow": 0.3,
+        "published_at": "2026-03-02"
+      },
+      {
+        "date": "2026-03-05",
+        "pig_price": 11.89,
+        "pig_wow": -4.5,
+        "piglet_price": 27.44,
+        "piglet_wow": 0.0,
+        "published_at": "2026-03-10"
+      },
+      {
+        "date": "2026-03-12",
+        "pig_price": 11.38,
+        "pig_wow": -4.3,
+        "piglet_price": 26.9,
+        "piglet_wow": -2.0,
+        "published_at": "2026-03-18"
+      },
+      {
+        "date": "2026-03-19",
+        "pig_price": 11.05,
+        "pig_wow": -2.9,
+        "piglet_price": 26.2,
+        "piglet_wow": -2.6,
+        "published_at": "2026-03-25"
+      },
+      {
+        "date": "2026-03-26",
+        "pig_price": 10.68,
+        "pig_wow": -3.3,
+        "piglet_price": 25.42,
+        "piglet_wow": -3.0,
+        "published_at": "2026-03-30"
+      },
+      {
+        "date": "2026-04-02",
+        "pig_price": 10.4,
+        "pig_wow": -2.6,
+        "piglet_price": 24.56,
+        "piglet_wow": -3.4,
+        "published_at": "2026-04-08"
+      },
+      {
+        "date": "2026-04-09",
+        "pig_price": 10.03,
+        "pig_wow": -3.6,
+        "piglet_price": 23.77,
+        "piglet_wow": -3.2,
+        "published_at": "2026-04-15"
+      },
+      {
+        "date": "2026-04-16",
+        "pig_price": 9.75,
+        "pig_wow": -2.8,
+        "piglet_price": 23.11,
+        "piglet_wow": -2.8,
+        "published_at": "2026-04-22"
+      },
+      {
+        "date": "2026-04-23",
+        "pig_price": 10.0,
+        "pig_wow": 2.6,
+        "piglet_price": 22.94,
+        "piglet_wow": -0.7,
+        "published_at": "2026-05-09"
+      },
+      {
+        "date": "2026-04-30",
+        "pig_price": 10.18,
+        "pig_wow": 1.8,
+        "piglet_price": 23.11,
+        "piglet_wow": 0.7,
+        "published_at": "2026-05-09"
+      },
+      {
+        "date": "2026-05-07",
+        "pig_price": 10.19,
+        "pig_wow": 0.1,
+        "piglet_price": 23.26,
+        "piglet_wow": 0.6,
+        "published_at": "2026-05-14"
+      },
+      {
+        "date": "2026-05-14",
+        "pig_price": 10.16,
+        "pig_wow": -0.3,
+        "piglet_price": 23.31,
+        "piglet_wow": 0.2,
+        "published_at": "2026-05-20"
+      },
+      {
+        "date": "2026-05-21",
+        "pig_price": 10.12,
+        "pig_wow": -0.4,
+        "piglet_price": 23.39,
+        "piglet_wow": 0.3,
+        "published_at": "2026-05-26"
+      },
+      {
+        "date": "2026-06-04",
+        "pig_price": 10.14,
+        "pig_wow": 0.0,
+        "piglet_price": 23.3,
+        "piglet_wow": -0.6,
+        "published_at": "2026-06-10"
+      },
+      {
+        "date": "2026-06-11",
+        "pig_price": 10.08,
+        "pig_wow": -0.6,
+        "piglet_price": 22.9,
+        "piglet_wow": -1.7,
+        "published_at": "2026-06-17"
+      },
+      {
+        "date": "2026-06-18",
+        "pig_price": 10.06,
+        "pig_wow": -0.2,
+        "piglet_price": 22.29,
+        "piglet_wow": -2.7,
+        "published_at": "2026-06-23"
+      },
+      {
+        "date": "2026-06-25",
+        "pig_price": 10.06,
+        "pig_wow": 0.0,
+        "piglet_price": 21.67,
+        "piglet_wow": -2.8,
+        "published_at": "2026-07-01"
+      },
+      {
+        "date": "2026-07-02",
+        "pig_price": 10.48,
+        "pig_wow": 4.2,
+        "piglet_price": 21.64,
+        "piglet_wow": -0.1,
+        "published_at": "2026-07-07"
+      },
+      {
+        "date": "2026-07-09",
+        "pig_price": 11.35,
+        "pig_wow": 8.3,
+        "piglet_price": 22.43,
+        "piglet_wow": 3.7,
+        "published_at": "2026-07-14"
+      },
+      {
+        "date": "2026-07-16",
+        "pig_price": 11.5,
+        "pig_wow": 1.3,
+        "piglet_price": 22.91,
+        "piglet_wow": 2.1,
+        "published_at": "2026-07-22"
+      },
+      {
+        "date": "2026-07-23",
+        "pig_price": 11.45,
+        "pig_wow": -0.4,
+        "piglet_price": 23.2,
+        "piglet_wow": 1.3,
+        "published_at": "2026-07-29"
+      },
+      {
+        "date": "2026-07-30",
+        "pig_price": 11.22,
+        "pig_wow": -2.0,
+        "piglet_price": 23.0,
+        "piglet_wow": -0.9,
+        "published_at": "2026-08-04"
+      },
+      {
+        "date": "2026-08-06",
+        "pig_price": 11.13,
+        "pig_wow": -0.8,
+        "piglet_price": 22.42,
+        "piglet_wow": -2.5,
+        "published_at": "2026-08-11"
+      },
+      {
+        "date": "2026-08-13",
+        "pig_price": 11.23,
+        "pig_wow": 0.9,
+        "piglet_price": 21.98,
+        "piglet_wow": -2.0,
+        "published_at": "2026-08-19"
+      },
+      {
+        "date": "2026-08-20",
+        "pig_price": 11.52,
+        "pig_wow": 2.6,
+        "piglet_price": 21.75,
+        "piglet_wow": -1.0,
+        "published_at": "2026-08-25"
+      },
+      {
+        "date": "2026-08-27",
+        "pig_price": 11.55,
+        "pig_wow": 0.3,
+        "piglet_price": 21.48,
+        "piglet_wow": -1.2,
+        "published_at": "2026-09-01"
+      },
+      {
+        "date": "2026-09-03",
+        "pig_price": 11.59,
+        "pig_wow": 0.3,
+        "piglet_price": 21.12,
+        "piglet_wow": -1.7,
+        "published_at": "2026-09-08"
+      },
+      {
+        "date": "2026-09-10",
+        "pig_price": 11.54,
+        "pig_wow": -0.4,
+        "piglet_price": 20.83,
+        "piglet_wow": -1.4,
+        "published_at": "2026-09-16"
+      },
+      {
+        "date": "2026-09-17",
+        "pig_price": 11.48,
+        "pig_wow": -0.5,
+        "piglet_price": 20.61,
+        "piglet_wow": -1.1,
+        "published_at": "2026-09-22"
+      },
+      {
+        "date": "2026-09-24",
+        "pig_price": 11.36,
+        "pig_wow": -1.0,
+        "piglet_price": 20.2,
+        "piglet_wow": -2.0,
+        "published_at": "2026-09-30"
+      },
+      {
+        "date": "2026-09-30",
+        "pig_price": 11.13,
+        "pig_wow": -2.0,
+        "piglet_price": 19.77,
+        "piglet_wow": -2.1,
+        "published_at": "2026-10-08"
+      },
+      {
+        "date": "2026-10-08",
+        "pig_price": 11.07,
+        "pig_wow": -0.5,
+        "piglet_price": 19.51,
+        "piglet_wow": -1.3,
+        "published_at": "2026-10-14"
+      },
+      {
+        "date": "2026-10-15",
+        "pig_price": 10.89,
+        "pig_wow": -1.6,
+        "piglet_price": 19.05,
+        "piglet_wow": -2.4,
+        "published_at": "2026-10-20"
+      },
+      {
+        "date": "2026-10-22",
+        "pig_price": 10.71,
+        "pig_wow": -1.7,
+        "piglet_price": 18.45,
+        "piglet_wow": -0.0,
+        "published_at": "2026-10-27"
+      },
+      {
+        "date": "2026-10-29",
+        "pig_price": 10.41,
+        "pig_wow": -2.8,
+        "piglet_price": 17.88,
+        "piglet_wow": -3.1,
+        "published_at": "2026-11-13"
+      },
+      {
+        "date": "2026-11-05",
+        "pig_price": 10.11,
+        "pig_wow": -2.9,
+        "piglet_price": 17.4,
+        "piglet_wow": -2.7,
+        "published_at": "2026-11-13"
+      },
+      {
+        "date": "2026-11-12",
+        "pig_price": 9.81,
+        "pig_wow": -3.0,
+        "piglet_price": 16.92,
+        "piglet_wow": -2.8,
+        "published_at": "2026-11-18"
+      },
+      {
+        "date": "2026-11-19",
+        "pig_price": 9.95,
+        "pig_wow": 1.4,
+        "piglet_price": 16.72,
+        "piglet_wow": -1.2,
+        "published_at": "2026-11-25"
+      },
+      {
+        "date": "2026-11-26",
+        "pig_price": 10.26,
+        "pig_wow": 3.1,
+        "piglet_price": 16.77,
+        "piglet_wow": 0.3,
+        "published_at": "2026-12-03"
+      },
+      {
+        "date": "2026-12-03",
+        "pig_price": 10.31,
+        "pig_wow": 0.5,
+        "piglet_price": 16.73,
+        "piglet_wow": -0.2,
+        "published_at": "2026-12-08"
+      }
+    ],
+    "_sources": {
+      "牧原股价": "自动·腾讯行情（43.90元）",
+      "日度猪价": "自动·搜猪网（2026-10-30：9.16元/公斤）",
+      "价格走势": "自动·农业农村部周度（2026-12-03，45个锚点）",
+      "母猪存栏": "人工·月度官方数据",
+      "库存/成本/利润": "人工·研究底稿"
+    }
+  },
+  "price_history": [
+    {
+      "date": "2026-01-22",
+      "pig_price": 13.39,
+      "pig_wow": 2.5,
+      "piglet_price": 25.96,
+      "piglet_wow": 4.5,
+      "published_at": "2026-01-27"
+    },
+    {
+      "date": "2026-01-29",
+      "pig_price": 13.43,
+      "pig_wow": 0.3,
+      "piglet_price": 26.87,
+      "piglet_wow": 3.5,
+      "published_at": "2026-02-04"
+    },
+    {
+      "date": "2026-02-05",
+      "pig_price": 13.27,
+      "pig_wow": -1.2,
+      "piglet_price": 27.39,
+      "piglet_wow": 1.9,
+      "published_at": "2026-02-10"
+    },
+    {
+      "date": "2026-02-12",
+      "pig_price": 12.94,
+      "pig_wow": -2.5,
+      "piglet_price": 27.56,
+      "piglet_wow": 0.6,
+      "published_at": "2026-02-26"
+    },
+    {
+      "date": "2026-02-26",
+      "pig_price": 12.45,
+      "pig_wow": -1.3,
+      "piglet_price": 27.67,
+      "piglet_wow": 0.1,
+      "published_at": "2026-03-03"
+    },
+    {
+      "date": "2026-03-02",
+      "pig_price": 12.62,
+      "pig_wow": -2.5,
+      "piglet_price": 27.64,
+      "piglet_wow": 0.3,
+      "published_at": "2026-03-02"
+    },
+    {
+      "date": "2026-03-05",
+      "pig_price": 11.89,
+      "pig_wow": -4.5,
+      "piglet_price": 27.44,
+      "piglet_wow": 0.0,
+      "published_at": "2026-03-10"
+    },
+    {
+      "date": "2026-03-12",
+      "pig_price": 11.38,
+      "pig_wow": -4.3,
+      "piglet_price": 26.9,
+      "piglet_wow": -2.0,
+      "published_at": "2026-03-18"
+    },
+    {
+      "date": "2026-03-19",
+      "pig_price": 11.05,
+      "pig_wow": -2.9,
+      "piglet_price": 26.2,
+      "piglet_wow": -2.6,
+      "published_at": "2026-03-25"
+    },
+    {
+      "date": "2026-03-26",
+      "pig_price": 10.68,
+      "pig_wow": -3.3,
+      "piglet_price": 25.42,
+      "piglet_wow": -3.0,
+      "published_at": "2026-03-30"
+    },
+    {
+      "date": "2026-04-02",
+      "pig_price": 10.4,
+      "pig_wow": -2.6,
+      "piglet_price": 24.56,
+      "piglet_wow": -3.4,
+      "published_at": "2026-04-08"
+    },
+    {
+      "date": "2026-04-09",
+      "pig_price": 10.03,
+      "pig_wow": -3.6,
+      "piglet_price": 23.77,
+      "piglet_wow": -3.2,
+      "published_at": "2026-04-15"
+    },
+    {
+      "date": "2026-04-16",
+      "pig_price": 9.75,
+      "pig_wow": -2.8,
+      "piglet_price": 23.11,
+      "piglet_wow": -2.8,
+      "published_at": "2026-04-22"
+    },
+    {
+      "date": "2026-04-23",
+      "pig_price": 10.0,
+      "pig_wow": 2.6,
+      "piglet_price": 22.94,
+      "piglet_wow": -0.7,
+      "published_at": "2026-05-09"
+    },
+    {
+      "date": "2026-04-30",
+      "pig_price": 10.18,
+      "pig_wow": 1.8,
+      "piglet_price": 23.11,
+      "piglet_wow": 0.7,
+      "published_at": "2026-05-09"
+    },
+    {
+      "date": "2026-05-07",
+      "pig_price": 10.19,
+      "pig_wow": 0.1,
+      "piglet_price": 23.26,
+      "piglet_wow": 0.6,
+      "published_at": "2026-05-14"
+    },
+    {
+      "date": "2026-05-14",
+      "pig_price": 10.16,
+      "pig_wow": -0.3,
+      "piglet_price": 23.31,
+      "piglet_wow": 0.2,
+      "published_at": "2026-05-20"
+    },
+    {
+      "date": "2026-05-21",
+      "pig_price": 10.12,
+      "pig_wow": -0.4,
+      "piglet_price": 23.39,
+      "piglet_wow": 0.3,
+      "published_at": "2026-05-26"
+    },
+    {
+      "date": "2026-06-04",
+      "pig_price": 10.14,
+      "pig_wow": 0.0,
+      "piglet_price": 23.3,
+      "piglet_wow": -0.6,
+      "published_at": "2026-06-10"
+    },
+    {
+      "date": "2026-06-11",
+      "pig_price": 10.08,
+      "pig_wow": -0.6,
+      "piglet_price": 22.9,
+      "piglet_wow": -1.7,
+      "published_at": "2026-06-17"
+    },
+    {
+      "date": "2026-06-18",
+      "pig_price": 10.06,
+      "pig_wow": -0.2,
+      "piglet_price": 22.29,
+      "piglet_wow": -2.7,
+      "published_at": "2026-06-23"
+    },
+    {
+      "date": "2026-06-25",
+      "pig_price": 10.06,
+      "pig_wow": 0.0,
+      "piglet_price": 21.67,
+      "piglet_wow": -2.8,
+      "published_at": "2026-07-01"
+    },
+    {
+      "date": "2026-07-02",
+      "pig_price": 10.48,
+      "pig_wow": 4.2,
+      "piglet_price": 21.64,
+      "piglet_wow": -0.1,
+      "published_at": "2026-07-07"
+    },
+    {
+      "date": "2026-07-09",
+      "pig_price": 11.35,
+      "pig_wow": 8.3,
+      "piglet_price": 22.43,
+      "piglet_wow": 3.7,
+      "published_at": "2026-07-14"
+    },
+    {
+      "date": "2026-07-16",
+      "pig_price": 11.5,
+      "pig_wow": 1.3,
+      "piglet_price": 22.91,
+      "piglet_wow": 2.1,
+      "published_at": "2026-07-22"
+    },
+    {
+      "date": "2026-07-23",
+      "pig_price": 11.45,
+      "pig_wow": -0.4,
+      "piglet_price": 23.2,
+      "piglet_wow": 1.3,
+      "published_at": "2026-07-29"
+    },
+    {
+      "date": "2026-07-30",
+      "pig_price": 11.22,
+      "pig_wow": -2.0,
+      "piglet_price": 23.0,
+      "piglet_wow": -0.9,
+      "published_at": "2026-08-04"
+    },
+    {
+      "date": "2026-08-06",
+      "pig_price": 11.13,
+      "pig_wow": -0.8,
+      "piglet_price": 22.42,
+      "piglet_wow": -2.5,
+      "published_at": "2026-08-11"
+    },
+    {
+      "date": "2026-08-13",
+      "pig_price": 11.23,
+      "pig_wow": 0.9,
+      "piglet_price": 21.98,
+      "piglet_wow": -2.0,
+      "published_at": "2026-08-19"
+    },
+    {
+      "date": "2026-08-20",
+      "pig_price": 11.52,
+      "pig_wow": 2.6,
+      "piglet_price": 21.75,
+      "piglet_wow": -1.0,
+      "published_at": "2026-08-25"
+    },
+    {
+      "date": "2026-08-27",
+      "pig_price": 11.55,
+      "pig_wow": 0.3,
+      "piglet_price": 21.48,
+      "piglet_wow": -1.2,
+      "published_at": "2026-09-01"
+    },
+    {
+      "date": "2026-09-03",
+      "pig_price": 11.59,
+      "pig_wow": 0.3,
+      "piglet_price": 21.12,
+      "piglet_wow": -1.7,
+      "published_at": "2026-09-08"
+    },
+    {
+      "date": "2026-09-10",
+      "pig_price": 11.54,
+      "pig_wow": -0.4,
+      "piglet_price": 20.83,
+      "piglet_wow": -1.4,
+      "published_at": "2026-09-16"
+    },
+    {
+      "date": "2026-09-17",
+      "pig_price": 11.48,
+      "pig_wow": -0.5,
+      "piglet_price": 20.61,
+      "piglet_wow": -1.1,
+      "published_at": "2026-09-22"
+    },
+    {
+      "date": "2026-09-24",
+      "pig_price": 11.36,
+      "pig_wow": -1.0,
+      "piglet_price": 20.2,
+      "piglet_wow": -2.0,
+      "published_at": "2026-09-30"
+    },
+    {
+      "date": "2026-09-30",
+      "pig_price": 11.13,
+      "pig_wow": -2.0,
+      "piglet_price": 19.77,
+      "piglet_wow": -2.1,
+      "published_at": "2026-10-08"
+    },
+    {
+      "date": "2026-10-08",
+      "pig_price": 11.07,
+      "pig_wow": -0.5,
+      "piglet_price": 19.51,
+      "piglet_wow": -1.3,
+      "published_at": "2026-10-14"
+    },
+    {
+      "date": "2026-10-15",
+      "pig_price": 10.89,
+      "pig_wow": -1.6,
+      "piglet_price": 19.05,
+      "piglet_wow": -2.4,
+      "published_at": "2026-10-20"
+    },
+    {
+      "date": "2026-10-22",
+      "pig_price": 10.71,
+      "pig_wow": -1.7,
+      "piglet_price": 18.45,
+      "piglet_wow": -0.0,
+      "published_at": "2026-10-27"
+    },
+    {
+      "date": "2026-10-29",
+      "pig_price": 10.41,
+      "pig_wow": -2.8,
+      "piglet_price": 17.88,
+      "piglet_wow": -3.1,
+      "published_at": "2026-11-13"
+    },
+    {
+      "date": "2026-11-05",
+      "pig_price": 10.11,
+      "pig_wow": -2.9,
+      "piglet_price": 17.4,
+      "piglet_wow": -2.7,
+      "published_at": "2026-11-13"
+    },
+    {
+      "date": "2026-11-12",
+      "pig_price": 9.81,
+      "pig_wow": -3.0,
+      "piglet_price": 16.92,
+      "piglet_wow": -2.8,
+      "published_at": "2026-11-18"
+    },
+    {
+      "date": "2026-11-19",
+      "pig_price": 9.95,
+      "pig_wow": 1.4,
+      "piglet_price": 16.72,
+      "piglet_wow": -1.2,
+      "published_at": "2026-11-25"
+    },
+    {
+      "date": "2026-11-26",
+      "pig_price": 10.26,
+      "pig_wow": 3.1,
+      "piglet_price": 16.77,
+      "piglet_wow": 0.3,
+      "published_at": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "pig_price": 10.31,
+      "pig_wow": 0.5,
+      "piglet_price": 16.73,
+      "piglet_wow": -0.2,
+      "published_at": "2026-12-08"
+    }
+  ],
+  "conclusion": "底部延续信号主导：猪价9.68元/公斤（12月14日）深度低于牧原完全成本11.4元，缺口2.5元/公斤；能繁母猪Q3末3602万头，首次跌破3750万政策保有量并越过3650万反转确认线，去化加速（Q3环比约-4.7%）。但供给拐点按10-12个月时滞落在2027年下半年，2027H1反转概率下调。当前判断——情景A（2027H1反转）30%、情景B（微利中枢+小周期）50%、情景C（十年微利）20%。对照持仓成本37.3元：现价44.37元（浮盈+18.9%），股价抢跑基本面、已逼近45元兑现线，策略为守住底仓、触及45元以上分批兑现、回调40-41元回补。",
+  "key_metrics": [
+    {
+      "name": "生猪现货均价",
+      "value": "9.68 元/公斤",
+      "delta": "12月14日 · 11月低点8.52元",
+      "dir": "up"
+    },
+    {
+      "name": "7公斤仔猪",
+      "value": "103.33 元/头",
+      "delta": "11月均价仅75.71元 · 仍深亏",
+      "dir": "up"
+    },
+    {
+      "name": "能繁母猪",
+      "value": "3602 万头",
+      "delta": "Q3末 · 环比约-4.7% 加速去化",
+      "dir": "down"
+    },
+    {
+      "name": "牧原完全成本",
+      "value": "11.4 元/公斤",
+      "delta": "11月 · 持续下探",
+      "dir": "up"
+    },
+    {
+      "name": "牧原前三季",
+      "value": "-93.18 亿元",
+      "delta": "Q3单季-32.41亿 · Q4或再扩大",
+      "dir": "down"
+    },
+    {
+      "name": "牧原股价",
+      "value": "44.37 元",
+      "delta": "成本37.3元 浮盈+18.9%",
+      "dir": "up"
+    }
+  ],
+  "scenarios": [
+    {
+      "key": "A",
+      "name": "2027H1 周期反转",
+      "prob": 30,
+      "base": 40
+    },
+    {
+      "key": "B",
+      "name": "微利中枢 + 小周期波动",
+      "prob": 50,
+      "base": 45
+    },
+    {
+      "key": "C",
+      "name": "严格十年微利 / 周期消失",
+      "prob": 20,
+      "base": 15
+    }
+  ],
+  "prob_reasons": [
+    "Q3母猪去化对应出栏收缩按10-12个月时滞兑现于2027Q2-Q3，供给拐点在2027下半年而非上半年 → A-10",
+    "政策绿区92%下限（约3450万头）构成产能托底 + PSY提升对冲数量去化 + 需求趋势收缩，指向波动熨平、中枢压低的常态化微利 → B+5",
+    "集中度提升+政策平滑削弱周期弹性，但本期深度亏损驱动加速去化证明出清机制未死 → C+5但保持少数派"
+  ],
+  "scenario_targets": {
+    "current_mcap": 2414,
+    "cost_mcap": 2029,
+    "scale_max": 5000,
+    "targets": [
+      {
+        "key": "A",
+        "lo": 3500,
+        "hi": 4600,
+        "price": "64-85 元",
+        "basis": "峰值利润 × 6-8 倍周期顶部纪律（猪价18元情景峰值利润约575亿）",
+        "note": "市场疯狂阶段可能透支此区间（2020年剧本）；80元上方逐步兑现，不把超涨当计划内收益"
+      },
+      {
+        "key": "B",
+        "lo": 1300,
+        "hi": 1900,
+        "price": "24-35 元",
+        "basis": "净利中枢90-130亿（头均130-180元 × 出栏7000-7500万头）× 12-15倍PE",
+        "note": "回报主要靠分红（50-75亿/年）；你的成本（37.3元）接近该情景定价上沿，赚的是类债券+期权的钱"
+      },
+      {
+        "key": "C",
+        "lo": 1000,
+        "hi": 1500,
+        "price": "18-28 元",
+        "basis": "红利股定价：年分红50-75亿，4-5%股息率，叠加估值逻辑切换的情绪超调",
+        "note": "周期消失的真实底部约20元上下（与雪球热帖独立测算吻合）；逻辑切换有2-3年渐变窗口"
+      }
+    ]
+  },
+  "factors": [
+    {
+      "name": "生猪现货价格",
+      "value": "9.68 元/公斤",
+      "threshold": "反转确认：连续4-6周站稳12.5元",
+      "status": "negative",
+      "note": "低于牧原完全成本11.4元达2.5元/公斤，行业深亏出清中"
+    },
+    {
+      "name": "能繁母猪存栏",
+      "value": "3602 万头（Q3环比约-4.7%）",
+      "threshold": "政策保有量 3750 万头；反转目标 3650 万头",
+      "status": "positive",
+      "note": "首次跌破保有量并越过3650反转线，累计去化10.9%超前两轮"
+    },
+    {
+      "name": "仔猪价格动向",
+      "value": "低迷修复（103元/头）",
+      "threshold": "暴涨=去化中断警报；低迷=去化持续",
+      "status": "neutral",
+      "note": "11月均价75.71元/头、销售仍亏-173元/头，低位修复非暴涨"
+    },
+    {
+      "name": "牧原完全成本",
+      "value": "11.4 元/公斤",
+      "threshold": "行业平均约 13 元/公斤",
+      "status": "positive",
+      "note": "6月11.7→11月11.4持续下探，现金成本约10.3元，全行业最低"
+    },
+    {
+      "name": "牧原单季利润",
+      "value": "Q3 -32.41 亿元",
+      "threshold": "单季转正 = 最硬右侧信号",
+      "status": "negative",
+      "note": "Q2约-37亿为峰值、Q3收窄，但11月均价创新低，Q4或再扩大"
+    },
+    {
+      "name": "冻品库存",
+      "value": "24.2%（回落中）",
+      "threshold": "高库存=反弹压制器",
+      "status": "warning",
+      "note": "8月峰值32.56%→11月底24.2%，仍处历史同期高位"
+    },
+    {
+      "name": "政策动向",
+      "value": "省级方案密集落地",
+      "threshold": "保有量3750万头 · 绿区下限约3450万",
+      "status": "positive",
+      "note": "广东等省方案出台，备案制+窗口指导常态化；存栏处绿区下半段"
+    },
+    {
+      "name": "猪价波动率",
+      "value": "深亏区磨底",
+      "threshold": "连续12个月11-14元窄幅 = 微利均衡警报",
+      "status": "neutral",
+      "note": "8.5-10.5元深亏区+加速去化，教科书式底部形态，周期机制仍在运转"
+    }
+  ],
+  "signals": {
+    "positive": [
+      "能繁母猪3602万头首次跌破3750万保有量，Q3环比-4.7%去化加速，累计去化10.9%超2021/2023两轮",
+      "反转前置条件首个达成：母猪已越过3650万确认线",
+      "牧原成本持续下探至11.4元/公斤，现金成本约10.3元，亏损期相对优势扩大",
+      "牧原主动调减能繁母猪65万头（362→297万），H股连续29日回购"
+    ],
+    "watch": [
+      "仔猪连涨三周至103元/头：仍深亏但需盯是否站稳100元上方（补栏情绪先行指标）",
+      "冻品库容率24.2%仍处历史高位，持续出库压制鲜价",
+      "PSY效率提升（行业24头+）部分对冲母猪数量去化成果",
+      "12月规模场出栏计划环比-4.3%，若超额完成将压制腌腊反弹高度"
+    ],
+    "risk": [
+      "股价44.37元抢跑基本面（11月猪价反创年内新低），Q4业绩预告若亏损扩大或引发回吐",
+      "12月下旬猪价在出栏恢复后存在二次探底风险"
+    ]
+  },
+  "position_zones": [
+    {
+      "range": "< 35 元",
+      "action": "加仓区",
+      "logic": "接近悲观定价下沿，用宝丰减仓资金加仓",
+      "active": false
+    },
+    {
+      "range": "35 - 37 元",
+      "action": "小幅加仓",
+      "logic": "接近持仓成本37.3元附近，市场给的第二次机会",
+      "active": false
+    },
+    {
+      "range": "38 - 42 元",
+      "action": "底仓躺平",
+      "logic": "已脱离该箱体；若回调至40-41元且去化逻辑不变可回补",
+      "active": false
+    },
+    {
+      "range": "42 - 45 元",
+      "action": "持有偏兑现",
+      "logic": "股价抢跑2027反转预期，守住底仓不追高，现价44.37元位于此区",
+      "active": true
+    },
+    {
+      "range": "> 45 元",
+      "action": "兑现部分",
+      "logic": "触及45元以上按纪律分批兑现1/4-1/3仓位",
+      "active": false
+    },
+    {
+      "range": "去化证伪",
+      "action": "止损纪律",
+      "logic": "母猪环比转正/仔猪暴涨 → 纪律优先于成本锚",
+      "active": false
+    }
+  ],
+  "next_watch": [
+    {
+      "time": "12月20-25日",
+      "item": "五部门联合发布11月生猪数据——母猪是否跌破3550万、环比能否维持-1%以上"
+    },
+    {
+      "time": "12月21日冬至",
+      "item": "腌腊需求兑现度——旺季不旺则12月下旬猪价二次探底风险上升"
+    },
+    {
+      "time": "12月下旬",
+      "item": "中央农村工作会议——产能调控是否加码或转向"
+    },
+    {
+      "time": "1月上旬",
+      "item": "牧原12月销售简报：均价能否回9.5元以上+全年出栏+Q4完全成本披露"
+    },
+    {
+      "time": "1月",
+      "item": "2026年度业绩预告：Q4亏损幅度验证，股价抢跑后的第一个基本面考验"
+    }
+  ],
+  "sources": {
+    "牧原股价": "腾讯行情（44.37元）",
+    "日度猪价": "搜猪网/猪好多（2026-12-14：9.68元/公斤）",
+    "价格走势": "农业农村部周度（2026-12-03，45个锚点）",
+    "母猪存栏": "农业农村部季度（2026Q3末3602万头）",
+    "库存/成本/利润": "研究底稿+牧原三季报/11月销售简报"
+  }
+}
